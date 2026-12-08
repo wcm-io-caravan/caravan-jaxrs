@@ -28,6 +28,7 @@ jobs:
         with:
           os: ${{ matrix.os }}
           java-version: ${{ matrix.java }}
+          maven-executable: ./mvnw
           sonar-run-on-os: ubuntu-latest
           sonar-run-on-java-version: 21
           github-token: ${{ secrets.GITHUB_TOKEN }}
