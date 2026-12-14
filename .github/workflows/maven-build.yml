@@ -33,4 +33,4 @@ jobs:
           sonar-run-on-java-version: 21
           github-token: ${{ secrets.GITHUB_TOKEN }}
           # clean install required for slingfeature-maven-plugin
-          maven-verify-args: -s ./.maven-settings.xml -Pcontinuous-integration -B -U clean install
+          maven-verify-args: -s ./.maven-settings.xml --ignore-transitive-repositories -Pcontinuous-integration -B clean install
